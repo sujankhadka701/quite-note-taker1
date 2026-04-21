@@ -1,1 +1,1 @@
-# quite-note-taker1
+# quick-note-taker
